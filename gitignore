@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+*.egg-info/
+
+# Streamlit
+.streamlit/
+
+# Generated output files
+dna_analysis_report.csv
+dna_analysis_results.csv
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
